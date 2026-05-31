@@ -1,0 +1,6 @@
+{
+  "name": "Edukasi SoC Smartphone",
+  "description": "Media pembelajaran interaktif modern tentang System on Chip (SoC) pada smartphone untuk pemula.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
